@@ -61,7 +61,7 @@ A comprehensive Flutter application designed for hackathon demonstration, featur
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
+git clone <https://github.com/hayyaanraza/Tourist-Safety-Prototype.git>
 cd travel-safe
 ```
 
